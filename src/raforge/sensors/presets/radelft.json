@@ -1,0 +1,10 @@
+{
+  "sensor": "radelft",
+  "radar": "Texas Instruments MMWCAS-RF-EVM",
+  "grid_size": [
+    128,
+    128
+  ],
+  "resampling": "area",
+  "invalid_range_rows": 6
+}

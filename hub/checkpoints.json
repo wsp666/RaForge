@@ -1,0 +1,14 @@
+{
+  "kradar": {
+    "dataset": "K-Radar",
+    "radar": "RETINA-4ST",
+    "config": "kradar/config.json",
+    "weights": "kradar/model.safetensors"
+  },
+  "radelft": {
+    "dataset": "RaDelft",
+    "radar": "Texas Instruments MMWCAS-RF-EVM",
+    "config": "radelft/config.json",
+    "weights": "radelft/model.safetensors"
+  }
+}

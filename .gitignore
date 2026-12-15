@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.coverage
+/build/
+/dist/
+.venv/
+.env
+.DS_Store
+
+# Keep the source repository small. Publish the weights from hub/ separately.
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.npy
+*.npz
+/runs/

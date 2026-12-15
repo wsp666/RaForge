@@ -1,0 +1,12 @@
+include LICENSE
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include tools *.py
+recursive-include hub *.md *.json .gitattributes
+global-exclude *.safetensors *.ckpt *.pt *.pth *.npy *.npz *.py[cod]
+prune hub/.cache
+include hub/SHA256SUMS
+recursive-include docs *.md
+recursive-include assets *.png *.gif
+recursive-include assets/badges *.svg
+include assets/raforge-architecture.pdf

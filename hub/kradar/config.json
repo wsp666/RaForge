@@ -1,0 +1,123 @@
+{
+  "format_version": 1,
+  "sensor": "kradar",
+  "model": {
+    "sample_size": [
+      128,
+      128
+    ],
+    "window_size": 2,
+    "base_channels": 64,
+    "output_mode": "intensity_only",
+    "condition_dim": 256,
+    "spatial_embed_dims": [
+      128,
+      256,
+      384
+    ],
+    "spatial_depths": [
+      1,
+      1,
+      1
+    ],
+    "spatial_num_heads": [
+      4,
+      8,
+      12
+    ],
+    "motion_source": "external_flow",
+    "ra_motion_mode": "no_flow",
+    "reflector_hidden_channels": 64,
+    "predict_visibility": true,
+    "range_kernel_size": 31,
+    "azimuth_kernel_size": 31,
+    "range_width": 6.0,
+    "azimuth_width": 3.0,
+    "range_decay": 0.15599898993968964,
+    "azimuth_decay": 0.1861487776041031,
+    "exponent": 2.0,
+    "parameter_bounds": {
+      "range_width": [
+        3.0,
+        12.0
+      ],
+      "azimuth_width": [
+        1.5,
+        6.0
+      ],
+      "range_decay": [
+        0.03899974748492241,
+        0.6239959597587585
+      ],
+      "azimuth_decay": [
+        0.04653719440102577,
+        0.7445951104164124
+      ],
+      "exponent": [
+        1.0,
+        4.0
+      ]
+    },
+    "gamma_range_max": 1.0,
+    "gamma_azimuth_max": 1.0,
+    "gamma_coupled_max": 0.5,
+    "directional_energies": [
+      0.4,
+      0.4,
+      0.2
+    ],
+    "white_energy_min": 0.15,
+    "block_out_channels": [
+      64,
+      128,
+      192,
+      256
+    ],
+    "layers_per_block": 2,
+    "attention_head_dim": 8,
+    "norm_num_groups": 8,
+    "num_train_timesteps": 100,
+    "beta_schedule": "squaredcos_cap_v2",
+    "prediction_type": "v_prediction",
+    "num_inference_steps": 16,
+    "eta": 0.0,
+    "deterministic": true,
+    "seed": 0,
+    "min_snr_gamma": 5.0,
+    "radar_min": null,
+    "radar_max": null,
+    "invalid_range_rows": 6,
+    "peak_loss_enabled": false,
+    "peak_loss_weight": 0.01,
+    "ablation_mode": "full_model",
+    "response_prior_mode": null,
+    "diffusion_center_mode": null,
+    "directional_noise_enabled": null,
+    "spatial_control_enabled": true,
+    "spatial_projected_input_channels": 32,
+    "spatial_pyramid_channels": [
+      32,
+      64,
+      128,
+      192
+    ],
+    "spatial_injection_gain_init": 0.1,
+    "inject_down_blocks": true,
+    "inject_mid_block": true,
+    "structure_gt_weight": 4.0,
+    "structure_control_weight": 2.0,
+    "structure_pooling_kernel": 5,
+    "structure_min_weight": 0.5,
+    "structure_max_weight": 5.0,
+    "lidar_alignment_enabled": true,
+    "lidar_alignment_weight": 0.05,
+    "lidar_alignment_window": 5,
+    "control_alignment_enabled": true,
+    "control_alignment_weight": 0.02,
+    "control_alignment_window": 5,
+    "detach_control_in_diffusion_forward": true,
+    "detach_directional_noise_in_diffusion_forward": true,
+    "train_directional_noise_energy": false
+  },
+  "weights_sha256": "473b8f7c94410d50b3e6de638fbe1be7df2d63d613fb4c80431fb99bbec4b4f1"
+}

@@ -1,0 +1,10 @@
+{
+  "sensor": "kradar",
+  "radar": "RETINA-4ST",
+  "grid_size": [
+    128,
+    128
+  ],
+  "resampling": "crop",
+  "invalid_range_rows": 6
+}

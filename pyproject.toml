@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "raforge"
+version = "0.1.0"
+description = "Physics-structured diffusion for LiDAR-to-radar range–azimuth spectrum simulation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "torch>=2.4",
+    "diffusers>=0.36,<0.40",
+    "huggingface-hub>=0.34,<2",
+    "safetensors>=0.4.3",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.9", "build>=1.2"]
+examples = ["matplotlib>=3.7", "pillow>=9"]
+
+[project.scripts]
+raforge = "raforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.setuptools.package-data]
+"raforge" = ["py.typed"]
+"raforge.sensors" = ["presets/*.json"]
+"raforge.recipes" = ["presets/*.json"]
